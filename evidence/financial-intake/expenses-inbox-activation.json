@@ -47,7 +47,18 @@
       "active_subscriptions_at_publication": 0,
       "client_delivery": "unverified"
     },
-    "deployed_model_visible_page": "pending",
-    "authorized_booking_and_link": "pending"
+    "deployed_model_visible_page": "blocked_in_hosted_catalogue",
+    "authorized_booking_and_link": "unbooked",
+    "hosted_retest_2026_11_30": {
+      "server_tools": 132,
+      "connected_client_tools": 131,
+      "server_has_visual_reader_and_candidate_booking": true,
+      "client_has_visual_reader_and_candidate_booking": false,
+      "billing_mail_text_reader": "unsupported_attachment_media_type",
+      "direct_upload_text_reader": "attachment_pdf_no_text_layer",
+      "mail_pdf_state": "needs_review",
+      "direct_upload_state": "needs_review",
+      "expense_created": false
+    }
   }
 }
