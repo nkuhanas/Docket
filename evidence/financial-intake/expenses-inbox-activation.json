@@ -47,8 +47,8 @@
       "active_subscriptions_at_publication": 0,
       "client_delivery": "unverified"
     },
-    "deployed_model_visible_page": "blocked_in_hosted_catalogue",
-    "authorized_booking_and_link": "unbooked",
+    "deployed_model_visible_page": "verified_in_chatgpt_after_connection_refresh",
+    "authorized_booking_and_link": "verified_by_canonical_readback",
     "hosted_retest_2026_11_30": {
       "server_tools": 132,
       "connected_client_tools": 131,
@@ -59,6 +59,29 @@
       "mail_pdf_state": "needs_review",
       "direct_upload_state": "needs_review",
       "expense_created": false
+    },
+    "after_connection_refresh_2026_11_30": {
+      "agent_reported_matching_page_2_code": "LWHDCHJZ",
+      "link_decision_records_same_code": true,
+      "expense_ref": "exp_01M8QHM6MPG2M8PJ5HPZ966YZ9",
+      "amount": "0",
+      "currency": "USD",
+      "expense_count_in_2026_11_26_report": 1,
+      "mail_pdf": {
+        "state": "booked",
+        "declared_business_use_percent": "100",
+        "policy_revision": 3,
+        "write_off_intent": true
+      },
+      "direct_pdf": {
+        "state": "linked",
+        "declared_business_use_percent": "60",
+        "write_off_intent": true
+      },
+      "both_point_to_same_expense": true,
+      "declaration_conflict_preserved": true,
+      "cover_note_state": "needs_review",
+      "active_finance_subscriptions": 0
     }
   }
 }
