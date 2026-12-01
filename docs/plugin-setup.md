@@ -113,12 +113,16 @@ Deploy the server and publish any changed workflow skill through their existing
 release paths. Updating an App-backed plugin's skill does not by itself verify
 that ChatGPT has scanned its new tool catalogue.
 
-Open the existing plugin, select **MCPs**, choose the connected server, and under
-**Issues** select **Rescan**. Wait for completion and inspect tool availability;
-then test the affected read in a fresh chat. A scan can be unavailable while
-another scan or appeal is active, or when the plugin is ineligible. Preserve the
-existing App/plugin identity and connection rather than uploading a replacement.
-These are the [official OpenAI scan instructions](https://developers.openai.com/plugins/deploy/submission#scan-your-latest-changes).
+For the custom MCP connection in ChatGPT Plugins, open the existing connection
+and select **Refresh**. Inspect the tool list and changed inputs, then open a
+fresh chat. For Expenses, check for `docket_read_financial_page` and the
+`candidate_ref` input on `docket_record_expense` before retrying the retained
+invoice. [OpenAI's connection refresh procedure](https://developers.openai.com/plugins/deploy/connect-chatgpt#refresh-metadata)
+
+In the developer submission portal, **MCPs → connected server → Issues → Rescan**
+requests a review scan. If a tool still shows its previous schema, inspect
+**Live definition**, **Held update** and the finding for that tool. Use
+**Copy issues** to diagnose a held change. [OpenAI's scan and tool-issue procedure](https://developers.openai.com/plugins/deploy/submission#scan-your-latest-changes)
 
 For plugin 2.1.0, the Operator confirms that fresh work context loads. Four
 successful v67 server calls corroborate that result in the
